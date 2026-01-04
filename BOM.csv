@@ -1,0 +1,27 @@
+Reference,Value,Footprint,Quantity,Manufacturer,MPN,Description,DigiKey,Mouser
+U1,TXB0108PWR,TSSOP-20,1,Texas Instruments,TXB0108PWR,8-bit bidirectional level shifter,296-21527-1-ND,595-TXB0108PWR
+U2,TXB0108PWR,TSSOP-20,1,Texas Instruments,TXB0108PWR,8-bit bidirectional level shifter,296-21527-1-ND,595-TXB0108PWR
+U3,TXB0108PWR,TSSOP-20,1,Texas Instruments,TXB0108PWR,8-bit bidirectional level shifter,296-21527-1-ND,595-TXB0108PWR
+U4,TXB0108PWR,TSSOP-20,1,Texas Instruments,TXB0108PWR,8-bit bidirectional level shifter,296-21527-1-ND,595-TXB0108PWR
+C1,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C2,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C3,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C4,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C5,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C6,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C7,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C8,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C9,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C10,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C11,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C12,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C13,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C14,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C15,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+C16,100nF,0603,1,Generic,CC0603KRX7R9BB104,Ceramic capacitor 100nF 50V X7R,,
+J1,Header_2x18_Female,2.54mm,1,Generic,,Female header 2x18 for digital pins 22-53,,
+J2,Header_1x8_Female,2.54mm,1,Generic,,Female header 1x8 for power,,
+J3,Header_1x8_Female,2.54mm,1,Generic,,Female header 1x8 for analog,,
+J4,Header_2x18_Male,2.54mm,1,Generic,,Male header 2x18 for digital pins 22-53,,
+J5,Header_1x8_Male,2.54mm,1,Generic,,Male header 1x8 for power,,
+J6,Header_1x8_Male,2.54mm,1,Generic,,Male header 1x8 for analog,,

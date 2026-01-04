@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <style>
+      .wire { stroke: #417505; stroke-width: 2; fill: none; }
+      .wire-power { stroke: #cc0000; stroke-width: 2; fill: none; }
+      .wire-gnd { stroke: #000000; stroke-width: 2; fill: none; }
+      .ic-body { fill: #404040; stroke: #000000; stroke-width: 1; }
+      .ic-text { font-family: monospace; font-size: 10px; fill: white; }
+      .pin-text { font-family: monospace; font-size: 8px; fill: black; }
+      .label { font-family: sans-serif; font-size: 12px; fill: black; }
+      .title { font-family: sans-serif; font-size: 18px; font-weight: bold; fill: black; }
+      .subtitle { font-family: sans-serif; font-size: 14px; fill: #666; }
+      .cap { fill: #d4a574; stroke: #000000; stroke-width: 1; }
+      .header { fill: #333333; stroke: #000000; stroke-width: 1; }
+      .pin { fill: #ffd700; stroke: #000000; stroke-width: 0.5; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#ffffff"/>
+
+  <!-- Title Block -->
+  <text x="600" y="40" class="title" text-anchor="middle">RetroShield Level Shifter Shield</text>
+  <text x="600" y="60" class="subtitle" text-anchor="middle">3.3V (Arduino Due/Giga R1) ↔ 5V (RetroShield Z80)</text>
+
+  <!-- U1: TXB0108 - Address Bus Low (A0-A7) -->
+  <g transform="translate(100, 120)">
+    <rect x="0" y="0" width="120" height="200" class="ic-body"/>
+    <text x="60" y="20" class="ic-text" text-anchor="middle">U1</text>
+    <text x="60" y="35" class="ic-text" text-anchor="middle">TXB0108</text>
+    <text x="60" y="50" class="ic-text" text-anchor="middle">Addr Low</text>
+
+    <!-- Left side pins (3.3V / Arduino) -->
+    <text x="-5" y="75" class="pin-text" text-anchor="end">Pin22 A0</text>
+    <line x1="-30" y1="72" x2="0" y2="72" class="wire"/>
+    <text x="-5" y="90" class="pin-text" text-anchor="end">Pin23 A1</text>
+    <line x1="-30" y1="87" x2="0" y2="87" class="wire"/>
+    <text x="-5" y="105" class="pin-text" text-anchor="end">Pin24 A2</text>
+    <line x1="-30" y1="102" x2="0" y2="102" class="wire"/>
+    <text x="-5" y="120" class="pin-text" text-anchor="end">Pin25 A3</text>
+    <line x1="-30" y1="117" x2="0" y2="117" class="wire"/>
+    <text x="-5" y="135" class="pin-text" text-anchor="end">Pin26 A4</text>
+    <line x1="-30" y1="132" x2="0" y2="132" class="wire"/>
+    <text x="-5" y="150" class="pin-text" text-anchor="end">Pin27 A5</text>
+    <line x1="-30" y1="147" x2="0" y2="147" class="wire"/>
+    <text x="-5" y="165" class="pin-text" text-anchor="end">Pin28 A6</text>
+    <line x1="-30" y1="162" x2="0" y2="162" class="wire"/>
+    <text x="-5" y="180" class="pin-text" text-anchor="end">Pin29 A7</text>
+    <line x1="-30" y1="177" x2="0" y2="177" class="wire"/>
+
+    <!-- Right side pins (5V / RetroShield) -->
+    <text x="125" y="75" class="pin-text">Z80 A0</text>
+    <line x1="120" y1="72" x2="150" y2="72" class="wire"/>
+    <text x="125" y="90" class="pin-text">Z80 A1</text>
+    <line x1="120" y1="87" x2="150" y2="87" class="wire"/>
+    <text x="125" y="105" class="pin-text">Z80 A2</text>
+    <line x1="120" y1="102" x2="150" y2="102" class="wire"/>
+    <text x="125" y="120" class="pin-text">Z80 A3</text>
+    <line x1="120" y1="117" x2="150" y2="117" class="wire"/>
+    <text x="125" y="135" class="pin-text">Z80 A4</text>
+    <line x1="120" y1="132" x2="150" y2="132" class="wire"/>
+    <text x="125" y="150" class="pin-text">Z80 A5</text>
+    <line x1="120" y1="147" x2="150" y2="147" class="wire"/>
+    <text x="125" y="165" class="pin-text">Z80 A6</text>
+    <line x1="120" y1="162" x2="150" y2="162" class="wire"/>
+    <text x="125" y="180" class="pin-text">Z80 A7</text>
+    <line x1="120" y1="177" x2="150" y2="177" class="wire"/>
+
+    <!-- Power pins -->
+    <text x="60" y="-5" class="pin-text" text-anchor="middle">VCCB=3.3V  VCCA=5V</text>
+    <line x1="30" y1="-15" x2="30" y2="0" class="wire-power"/>
+    <line x1="90" y1="-15" x2="90" y2="0" class="wire-power"/>
+    <text x="60" y="215" class="pin-text" text-anchor="middle">GND</text>
+    <line x1="60" y1="200" x2="60" y2="220" class="wire-gnd"/>
+
+    <!-- Decoupling capacitor -->
+    <rect x="5" y="-35" width="20" height="10" class="cap"/>
+    <text x="15" y="-40" class="pin-text" text-anchor="middle">C1</text>
+    <rect x="95" y="-35" width="20" height="10" class="cap"/>
+    <text x="105" y="-40" class="pin-text" text-anchor="middle">C2</text>
+  </g>
+
+  <!-- U2: TXB0108 - Address Bus High (A8-A15) -->
+  <g transform="translate(350, 120)">
+    <rect x="0" y="0" width="120" height="200" class="ic-body"/>
+    <text x="60" y="20" class="ic-text" text-anchor="middle">U2</text>
+    <text x="60" y="35" class="ic-text" text-anchor="middle">TXB0108</text>
+    <text x="60" y="50" class="ic-text" text-anchor="middle">Addr High</text>
+
+    <!-- Left side pins -->
+    <text x="-5" y="75" class="pin-text" text-anchor="end">Pin30 A8</text>
+    <line x1="-30" y1="72" x2="0" y2="72" class="wire"/>
+    <text x="-5" y="90" class="pin-text" text-anchor="end">Pin31 A9</text>
+    <line x1="-30" y1="87" x2="0" y2="87" class="wire"/>
+    <text x="-5" y="105" class="pin-text" text-anchor="end">Pin32 A10</text>
+    <line x1="-30" y1="102" x2="0" y2="102" class="wire"/>
+    <text x="-5" y="120" class="pin-text" text-anchor="end">Pin33 A11</text>
+    <line x1="-30" y1="117" x2="0" y2="117" class="wire"/>
+    <text x="-5" y="135" class="pin-text" text-anchor="end">Pin34 A12</text>
+    <line x1="-30" y1="132" x2="0" y2="132" class="wire"/>
+    <text x="-5" y="150" class="pin-text" text-anchor="end">Pin35 A13</text>
+    <line x1="-30" y1="147" x2="0" y2="147" class="wire"/>
+    <text x="-5" y="165" class="pin-text" text-anchor="end">Pin36 A14</text>
+    <line x1="-30" y1="162" x2="0" y2="162" class="wire"/>
+    <text x="-5" y="180" class="pin-text" text-anchor="end">Pin37 A15</text>
+    <line x1="-30" y1="177" x2="0" y2="177" class="wire"/>
+
+    <!-- Right side pins -->
+    <text x="125" y="75" class="pin-text">Z80 A8</text>
+    <line x1="120" y1="72" x2="150" y2="72" class="wire"/>
+    <text x="125" y="90" class="pin-text">Z80 A9</text>
+    <line x1="120" y1="87" x2="150" y2="87" class="wire"/>
+    <text x="125" y="105" class="pin-text">Z80 A10</text>
+    <line x1="120" y1="102" x2="150" y2="102" class="wire"/>
+    <text x="125" y="120" class="pin-text">Z80 A11</text>
+    <line x1="120" y1="117" x2="150" y2="117" class="wire"/>
+    <text x="125" y="135" class="pin-text">Z80 A12</text>
+    <line x1="120" y1="132" x2="150" y2="132" class="wire"/>
+    <text x="125" y="150" class="pin-text">Z80 A13</text>
+    <line x1="120" y1="147" x2="150" y2="147" class="wire"/>
+    <text x="125" y="165" class="pin-text">Z80 A14</text>
+    <line x1="120" y1="162" x2="150" y2="162" class="wire"/>
+    <text x="125" y="180" class="pin-text">Z80 A15</text>
+    <line x1="120" y1="177" x2="150" y2="177" class="wire"/>
+
+    <!-- Power pins -->
+    <text x="60" y="-5" class="pin-text" text-anchor="middle">VCCB=3.3V  VCCA=5V</text>
+    <line x1="30" y1="-15" x2="30" y2="0" class="wire-power"/>
+    <line x1="90" y1="-15" x2="90" y2="0" class="wire-power"/>
+    <text x="60" y="215" class="pin-text" text-anchor="middle">GND</text>
+    <line x1="60" y1="200" x2="60" y2="220" class="wire-gnd"/>
+
+    <!-- Decoupling capacitor -->
+    <rect x="5" y="-35" width="20" height="10" class="cap"/>
+    <text x="15" y="-40" class="pin-text" text-anchor="middle">C3</text>
+    <rect x="95" y="-35" width="20" height="10" class="cap"/>
+    <text x="105" y="-40" class="pin-text" text-anchor="middle">C4</text>
+  </g>
+
+  <!-- U3: TXB0108 - Data Bus (D0-D7) -->
+  <g transform="translate(600, 120)">
+    <rect x="0" y="0" width="120" height="200" class="ic-body"/>
+    <text x="60" y="20" class="ic-text" text-anchor="middle">U3</text>
+    <text x="60" y="35" class="ic-text" text-anchor="middle">TXB0108</text>
+    <text x="60" y="50" class="ic-text" text-anchor="middle">Data Bus</text>
+
+    <!-- Left side pins -->
+    <text x="-5" y="75" class="pin-text" text-anchor="end">Pin42 D0</text>
+    <line x1="-30" y1="72" x2="0" y2="72" class="wire"/>
+    <text x="-5" y="90" class="pin-text" text-anchor="end">Pin43 D1</text>
+    <line x1="-30" y1="87" x2="0" y2="87" class="wire"/>
+    <text x="-5" y="105" class="pin-text" text-anchor="end">Pin44 D2</text>
+    <line x1="-30" y1="102" x2="0" y2="102" class="wire"/>
+    <text x="-5" y="120" class="pin-text" text-anchor="end">Pin45 D3</text>
+    <line x1="-30" y1="117" x2="0" y2="117" class="wire"/>
+    <text x="-5" y="135" class="pin-text" text-anchor="end">Pin46 D4</text>
+    <line x1="-30" y1="132" x2="0" y2="132" class="wire"/>
+    <text x="-5" y="150" class="pin-text" text-anchor="end">Pin47 D5</text>
+    <line x1="-30" y1="147" x2="0" y2="147" class="wire"/>
+    <text x="-5" y="165" class="pin-text" text-anchor="end">Pin48 D6</text>
+    <line x1="-30" y1="162" x2="0" y2="162" class="wire"/>
+    <text x="-5" y="180" class="pin-text" text-anchor="end">Pin49 D7</text>
+    <line x1="-30" y1="177" x2="0" y2="177" class="wire"/>
+
+    <!-- Right side pins -->
+    <text x="125" y="75" class="pin-text">Z80 D0</text>
+    <line x1="120" y1="72" x2="150" y2="72" class="wire"/>
+    <text x="125" y="90" class="pin-text">Z80 D1</text>
+    <line x1="120" y1="87" x2="150" y2="87" class="wire"/>
+    <text x="125" y="105" class="pin-text">Z80 D2</text>
+    <line x1="120" y1="102" x2="150" y2="102" class="wire"/>
+    <text x="125" y="120" class="pin-text">Z80 D3</text>
+    <line x1="120" y1="117" x2="150" y2="117" class="wire"/>
+    <text x="125" y="135" class="pin-text">Z80 D4</text>
+    <line x1="120" y1="132" x2="150" y2="132" class="wire"/>
+    <text x="125" y="150" class="pin-text">Z80 D5</text>
+    <line x1="120" y1="147" x2="150" y2="147" class="wire"/>
+    <text x="125" y="165" class="pin-text">Z80 D6</text>
+    <line x1="120" y1="162" x2="150" y2="162" class="wire"/>
+    <text x="125" y="180" class="pin-text">Z80 D7</text>
+    <line x1="120" y1="177" x2="150" y2="177" class="wire"/>
+
+    <!-- Power pins -->
+    <text x="60" y="-5" class="pin-text" text-anchor="middle">VCCB=3.3V  VCCA=5V</text>
+    <line x1="30" y1="-15" x2="30" y2="0" class="wire-power"/>
+    <line x1="90" y1="-15" x2="90" y2="0" class="wire-power"/>
+    <text x="60" y="215" class="pin-text" text-anchor="middle">GND</text>
+    <line x1="60" y1="200" x2="60" y2="220" class="wire-gnd"/>
+
+    <!-- Decoupling capacitor -->
+    <rect x="5" y="-35" width="20" height="10" class="cap"/>
+    <text x="15" y="-40" class="pin-text" text-anchor="middle">C5</text>
+    <rect x="95" y="-35" width="20" height="10" class="cap"/>
+    <text x="105" y="-40" class="pin-text" text-anchor="middle">C6</text>
+  </g>
+
+  <!-- U4: TXB0108 - Control Signals -->
+  <g transform="translate(850, 120)">
+    <rect x="0" y="0" width="120" height="200" class="ic-body"/>
+    <text x="60" y="20" class="ic-text" text-anchor="middle">U4</text>
+    <text x="60" y="35" class="ic-text" text-anchor="middle">TXB0108</text>
+    <text x="60" y="50" class="ic-text" text-anchor="middle">Control</text>
+
+    <!-- Left side pins -->
+    <text x="-5" y="75" class="pin-text" text-anchor="end">Pin38 /RST</text>
+    <line x1="-30" y1="72" x2="0" y2="72" class="wire"/>
+    <text x="-5" y="90" class="pin-text" text-anchor="end">Pin39 /IORQ</text>
+    <line x1="-30" y1="87" x2="0" y2="87" class="wire"/>
+    <text x="-5" y="105" class="pin-text" text-anchor="end">Pin40 /WR</text>
+    <line x1="-30" y1="102" x2="0" y2="102" class="wire"/>
+    <text x="-5" y="120" class="pin-text" text-anchor="end">Pin41 /MREQ</text>
+    <line x1="-30" y1="117" x2="0" y2="117" class="wire"/>
+    <text x="-5" y="135" class="pin-text" text-anchor="end">Pin50 /INT</text>
+    <line x1="-30" y1="132" x2="0" y2="132" class="wire"/>
+    <text x="-5" y="150" class="pin-text" text-anchor="end">Pin51 /NMI</text>
+    <line x1="-30" y1="147" x2="0" y2="147" class="wire"/>
+    <text x="-5" y="165" class="pin-text" text-anchor="end">Pin52 CLK</text>
+    <line x1="-30" y1="162" x2="0" y2="162" class="wire"/>
+    <text x="-5" y="180" class="pin-text" text-anchor="end">Pin53 /RD</text>
+    <line x1="-30" y1="177" x2="0" y2="177" class="wire"/>
+
+    <!-- Right side pins -->
+    <text x="125" y="75" class="pin-text">Z80 /RST</text>
+    <line x1="120" y1="72" x2="150" y2="72" class="wire"/>
+    <text x="125" y="90" class="pin-text">Z80 /IORQ</text>
+    <line x1="120" y1="87" x2="150" y2="87" class="wire"/>
+    <text x="125" y="105" class="pin-text">Z80 /WR</text>
+    <line x1="120" y1="102" x2="150" y2="102" class="wire"/>
+    <text x="125" y="120" class="pin-text">Z80 /MREQ</text>
+    <line x1="120" y1="117" x2="150" y2="117" class="wire"/>
+    <text x="125" y="135" class="pin-text">Z80 /INT</text>
+    <line x1="120" y1="132" x2="150" y2="132" class="wire"/>
+    <text x="125" y="150" class="pin-text">Z80 /NMI</text>
+    <line x1="120" y1="147" x2="150" y2="147" class="wire"/>
+    <text x="125" y="165" class="pin-text">Z80 CLK</text>
+    <line x1="120" y1="162" x2="150" y2="162" class="wire"/>
+    <text x="125" y="180" class="pin-text">Z80 /RD</text>
+    <line x1="120" y1="177" x2="150" y2="177" class="wire"/>
+
+    <!-- Power pins -->
+    <text x="60" y="-5" class="pin-text" text-anchor="middle">VCCB=3.3V  VCCA=5V</text>
+    <line x1="30" y1="-15" x2="30" y2="0" class="wire-power"/>
+    <line x1="90" y1="-15" x2="90" y2="0" class="wire-power"/>
+    <text x="60" y="215" class="pin-text" text-anchor="middle">GND</text>
+    <line x1="60" y1="200" x2="60" y2="220" class="wire-gnd"/>
+
+    <!-- Decoupling capacitor -->
+    <rect x="5" y="-35" width="20" height="10" class="cap"/>
+    <text x="15" y="-40" class="pin-text" text-anchor="middle">C7</text>
+    <rect x="95" y="-35" width="20" height="10" class="cap"/>
+    <text x="105" y="-40" class="pin-text" text-anchor="middle">C8</text>
+  </g>
+
+  <!-- Power Rails -->
+  <g transform="translate(50, 400)">
+    <text x="0" y="0" class="label" font-weight="bold">Power Distribution</text>
+
+    <!-- 3.3V Rail -->
+    <line x1="0" y1="30" x2="1050" y2="30" class="wire-power" stroke-width="3"/>
+    <text x="0" y="25" class="pin-text">3.3V (from Arduino)</text>
+    <circle cx="80" cy="30" r="5" fill="#cc0000"/>
+    <circle cx="330" cy="30" r="5" fill="#cc0000"/>
+    <circle cx="580" cy="30" r="5" fill="#cc0000"/>
+    <circle cx="830" cy="30" r="5" fill="#cc0000"/>
+    <text x="80" y="50" class="pin-text" text-anchor="middle">U1</text>
+    <text x="330" y="50" class="pin-text" text-anchor="middle">U2</text>
+    <text x="580" y="50" class="pin-text" text-anchor="middle">U3</text>
+    <text x="830" y="50" class="pin-text" text-anchor="middle">U4</text>
+
+    <!-- 5V Rail -->
+    <line x1="0" y1="80" x2="1050" y2="80" class="wire-power" stroke-width="3"/>
+    <text x="0" y="75" class="pin-text">5V (from Arduino or RetroShield)</text>
+    <circle cx="140" cy="80" r="5" fill="#cc0000"/>
+    <circle cx="390" cy="80" r="5" fill="#cc0000"/>
+    <circle cx="640" cy="80" r="5" fill="#cc0000"/>
+    <circle cx="890" cy="80" r="5" fill="#cc0000"/>
+    <text x="140" y="100" class="pin-text" text-anchor="middle">U1</text>
+    <text x="390" y="100" class="pin-text" text-anchor="middle">U2</text>
+    <text x="640" y="100" class="pin-text" text-anchor="middle">U3</text>
+    <text x="890" y="100" class="pin-text" text-anchor="middle">U4</text>
+
+    <!-- GND Rail -->
+    <line x1="0" y1="130" x2="1050" y2="130" class="wire-gnd" stroke-width="3"/>
+    <text x="0" y="125" class="pin-text">GND (common)</text>
+    <circle cx="110" cy="130" r="5" fill="#000000"/>
+    <circle cx="360" cy="130" r="5" fill="#000000"/>
+    <circle cx="610" cy="130" r="5" fill="#000000"/>
+    <circle cx="860" cy="130" r="5" fill="#000000"/>
+    <text x="110" y="150" class="pin-text" text-anchor="middle">U1</text>
+    <text x="360" y="150" class="pin-text" text-anchor="middle">U2</text>
+    <text x="610" y="150" class="pin-text" text-anchor="middle">U3</text>
+    <text x="860" y="150" class="pin-text" text-anchor="middle">U4</text>
+  </g>
+
+  <!-- Headers Representation -->
+  <g transform="translate(50, 600)">
+    <text x="0" y="0" class="label" font-weight="bold">Connectors</text>
+
+    <!-- Arduino Header (Bottom) -->
+    <rect x="0" y="20" width="400" height="40" class="header"/>
+    <text x="200" y="45" class="ic-text" text-anchor="middle">Arduino Header (Male - Bottom)</text>
+    <text x="200" y="75" class="pin-text" text-anchor="middle">Pins 22-53, Power, GND - Plugs into Arduino Due/Giga R1</text>
+
+    <!-- RetroShield Header (Top) -->
+    <rect x="500" y="20" width="400" height="40" class="header"/>
+    <text x="700" y="45" class="ic-text" text-anchor="middle">RetroShield Header (Female - Top)</text>
+    <text x="700" y="75" class="pin-text" text-anchor="middle">Pins 22-53, Power, GND - RetroShield plugs in here</text>
+  </g>
+
+  <!-- Notes -->
+  <g transform="translate(50, 720)">
+    <text x="0" y="0" class="label" font-weight="bold">Notes:</text>
+    <text x="0" y="20" class="pin-text">• All capacitors are 100nF ceramic (0603)</text>
+    <text x="0" y="35" class="pin-text">• TXB0108 OE pin tied to VCCA (5V) for always-on operation</text>
+    <text x="0" y="50" class="pin-text">• Bidirectional level shifting - no direction control needed</text>
+    <text x="0" y="65" class="pin-text">• VCCA = 5V (High voltage side - RetroShield)</text>
+    <text x="0" y="80" class="pin-text">• VCCB = 3.3V (Low voltage side - Arduino)</text>
+    <text x="400" y="20" class="pin-text">• Shield stacks between Arduino and RetroShield</text>
+    <text x="400" y="35" class="pin-text">• Compatible with Arduino Due and Giga R1 WiFi</text>
+    <text x="400" y="50" class="pin-text">• 32 signals total: 16 address + 8 data + 8 control</text>
+    <text x="400" y="65" class="pin-text">• Maximum speed: 100+ Mbps (TXB0108 spec)</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(900, 720)">
+    <text x="0" y="0" class="label" font-weight="bold">Legend:</text>
+    <line x1="0" y1="15" x2="30" y2="15" class="wire" stroke-width="2"/>
+    <text x="35" y="18" class="pin-text">Signal</text>
+    <line x1="0" y1="30" x2="30" y2="30" class="wire-power" stroke-width="2"/>
+    <text x="35" y="33" class="pin-text">Power</text>
+    <line x1="0" y1="45" x2="30" y2="45" class="wire-gnd" stroke-width="2"/>
+    <text x="35" y="48" class="pin-text">Ground</text>
+    <rect x="0" y="55" width="20" height="10" class="cap"/>
+    <text x="35" y="63" class="pin-text">Capacitor</text>
+  </g>
+
+  <!-- Border -->
+  <rect x="5" y="5" width="1190" height="890" fill="none" stroke="#000000" stroke-width="2"/>
+
+  <!-- Revision -->
+  <text x="1150" y="880" class="pin-text" text-anchor="end">Rev 1.0 - 2025-01-04</text>
+</svg>

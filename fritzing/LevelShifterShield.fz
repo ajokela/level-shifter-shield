@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module fritzingVersion="0.9.10" moduleId="LevelShifterShield">
+    <version>1.0</version>
+    <author>RetroShield Project</author>
+    <title>RetroShield Level Shifter Shield</title>
+    <label>Level Shifter</label>
+    <date>2025-01-04</date>
+    <tags>
+        <tag>level shifter</tag>
+        <tag>TXB0108</tag>
+        <tag>arduino</tag>
+        <tag>shield</tag>
+        <tag>retroshield</tag>
+        <tag>z80</tag>
+    </tags>
+    <properties>
+        <property name="family">Level Shifter Shield</property>
+        <property name="variant">TXB0108 x4</property>
+    </properties>
+    <description>
+        Level shifter shield for interfacing 3.3V Arduino boards (Due, Giga R1)
+        with 5V RetroShield Z80. Uses 4x TXB0108 8-bit bidirectional level shifters.
+    </description>
+    <views>
+        <schematicView>
+            <layers image="schematic/LevelShifterShield_schematic.svg">
+                <layer layerId="schematic"/>
+            </layers>
+        </schematicView>
+    </views>
+    <connectors>
+        <!-- Arduino Side (3.3V) - Address Bus Low -->
+        <connector id="connector0" name="A0_3V3" type="male">
+            <description>Address bit 0 (3.3V side) - Arduino Pin 22</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector0pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector1" name="A1_3V3" type="male">
+            <description>Address bit 1 (3.3V side) - Arduino Pin 23</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector1pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector2" name="A2_3V3" type="male">
+            <description>Address bit 2 (3.3V side) - Arduino Pin 24</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector2pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector3" name="A3_3V3" type="male">
+            <description>Address bit 3 (3.3V side) - Arduino Pin 25</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector3pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector4" name="A4_3V3" type="male">
+            <description>Address bit 4 (3.3V side) - Arduino Pin 26</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector4pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector5" name="A5_3V3" type="male">
+            <description>Address bit 5 (3.3V side) - Arduino Pin 27</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector5pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector6" name="A6_3V3" type="male">
+            <description>Address bit 6 (3.3V side) - Arduino Pin 28</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector6pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector7" name="A7_3V3" type="male">
+            <description>Address bit 7 (3.3V side) - Arduino Pin 29</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector7pin"/></schematicView>
+            </views>
+        </connector>
+        <!-- Address Bus High -->
+        <connector id="connector8" name="A8_3V3" type="male">
+            <description>Address bit 8 (3.3V side) - Arduino Pin 30</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector8pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector9" name="A9_3V3" type="male">
+            <description>Address bit 9 (3.3V side) - Arduino Pin 31</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector9pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector10" name="A10_3V3" type="male">
+            <description>Address bit 10 (3.3V side) - Arduino Pin 32</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector10pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector11" name="A11_3V3" type="male">
+            <description>Address bit 11 (3.3V side) - Arduino Pin 33</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector11pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector12" name="A12_3V3" type="male">
+            <description>Address bit 12 (3.3V side) - Arduino Pin 34</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector12pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector13" name="A13_3V3" type="male">
+            <description>Address bit 13 (3.3V side) - Arduino Pin 35</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector13pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector14" name="A14_3V3" type="male">
+            <description>Address bit 14 (3.3V side) - Arduino Pin 36</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector14pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector15" name="A15_3V3" type="male">
+            <description>Address bit 15 (3.3V side) - Arduino Pin 37</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector15pin"/></schematicView>
+            </views>
+        </connector>
+        <!-- Data Bus -->
+        <connector id="connector16" name="D0_3V3" type="male">
+            <description>Data bit 0 (3.3V side) - Arduino Pin 42</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector16pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector17" name="D1_3V3" type="male">
+            <description>Data bit 1 (3.3V side) - Arduino Pin 43</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector17pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector18" name="D2_3V3" type="male">
+            <description>Data bit 2 (3.3V side) - Arduino Pin 44</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector18pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector19" name="D3_3V3" type="male">
+            <description>Data bit 3 (3.3V side) - Arduino Pin 45</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector19pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector20" name="D4_3V3" type="male">
+            <description>Data bit 4 (3.3V side) - Arduino Pin 46</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector20pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector21" name="D5_3V3" type="male">
+            <description>Data bit 5 (3.3V side) - Arduino Pin 47</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector21pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector22" name="D6_3V3" type="male">
+            <description>Data bit 6 (3.3V side) - Arduino Pin 48</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector22pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector23" name="D7_3V3" type="male">
+            <description>Data bit 7 (3.3V side) - Arduino Pin 49</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector23pin"/></schematicView>
+            </views>
+        </connector>
+        <!-- Control Signals -->
+        <connector id="connector24" name="RESET_3V3" type="male">
+            <description>/RESET (3.3V side) - Arduino Pin 38</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector24pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector25" name="IORQ_3V3" type="male">
+            <description>/IORQ (3.3V side) - Arduino Pin 39</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector25pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector26" name="WR_3V3" type="male">
+            <description>/WR (3.3V side) - Arduino Pin 40</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector26pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector27" name="MREQ_3V3" type="male">
+            <description>/MREQ (3.3V side) - Arduino Pin 41</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector27pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector28" name="INT_3V3" type="male">
+            <description>/INT (3.3V side) - Arduino Pin 50</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector28pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector29" name="NMI_3V3" type="male">
+            <description>/NMI (3.3V side) - Arduino Pin 51</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector29pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector30" name="CLK_3V3" type="male">
+            <description>CLK (3.3V side) - Arduino Pin 52</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector30pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector31" name="RD_3V3" type="male">
+            <description>/RD (3.3V side) - Arduino Pin 53</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector31pin"/></schematicView>
+            </views>
+        </connector>
+        <!-- Power -->
+        <connector id="connector32" name="3V3" type="male">
+            <description>3.3V Power Input</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector32pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector33" name="5V" type="male">
+            <description>5V Power Input</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector33pin"/></schematicView>
+            </views>
+        </connector>
+        <connector id="connector34" name="GND" type="male">
+            <description>Ground</description>
+            <views>
+                <schematicView><p layer="schematic" svgId="connector34pin"/></schematicView>
+            </views>
+        </connector>
+    </connectors>
+</module>

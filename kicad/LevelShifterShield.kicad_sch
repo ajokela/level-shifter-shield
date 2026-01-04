@@ -1,0 +1,99 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b56")
+	(paper "A3")
+	(title_block
+		(title "RetroShield Level Shifter Shield")
+		(date "2025-01-04")
+		(rev "1.0")
+		(comment 1 "For Arduino Due / Giga R1 WiFi")
+		(comment 2 "3.3V <-> 5V Level Shifting")
+		(comment 3 "Uses 4x TXB0108 8-bit bidirectional level shifters")
+	)
+	(lib_symbols)
+	(text "U2: Address Bus High (A8-A15)\nPins 30-37"
+		(exclude_from_sim no)
+		(at 169.164 121.412 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "1540bd43-b510-4ea6-8f73-ab66ce0a1d5d")
+	)
+	(text "U3: Data Bus (D0-D7)\nPins 42-49"
+		(exclude_from_sim no)
+		(at 279.4 152.4 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "3ce4cc64-c5e5-49ce-9a8c-e687329b4cee")
+	)
+	(text "Pin Mapping:\n\nArduino    Function     RetroShield\n───────────────────────────────────\nPin 22     A0           Z80 A0\nPin 23     A1           Z80 A1\nPin 24     A2           Z80 A2\nPin 25     A3           Z80 A3\nPin 26     A4           Z80 A4\nPin 27     A5           Z80 A5\nPin 28     A6           Z80 A6\nPin 29     A7           Z80 A7\nPin 30     A8           Z80 A8\nPin 31     A9           Z80 A9\nPin 32     A10          Z80 A10\nPin 33     A11          Z80 A11\nPin 34     A12          Z80 A12\nPin 35     A13          Z80 A13\nPin 36     A14          Z80 A14\nPin 37     A15          Z80 A15\nPin 38     /RESET       Z80 /RESET\nPin 39     /IORQ        Z80 /IORQ\nPin 40     /WR          Z80 /WR\nPin 41     /MREQ        Z80 /MREQ\nPin 42     D0           Z80 D0\nPin 43     D1           Z80 D1\nPin 44     D2           Z80 D2\nPin 45     D3           Z80 D3\nPin 46     D4           Z80 D4\nPin 47     D5           Z80 D5\nPin 48     D6           Z80 D6\nPin 49     D7           Z80 D7\nPin 50     /INT         Z80 /INT\nPin 51     /NMI         Z80 /NMI\nPin 52     CLK          Z80 CLK\nPin 53     /RD          Z80 /RD"
+		(exclude_from_sim no)
+		(at 169.164 197.612 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "81145695-329b-4277-8d8b-432ad9298008")
+	)
+	(text "U1: Address Bus Low (A0-A7)\nPins 22-29"
+		(exclude_from_sim no)
+		(at 76.2 152.4 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "848c5733-cb58-419d-8c4a-034005e7be29")
+	)
+	(text "RetroShield Level Shifter Shield\n\nThis shield provides bidirectional level shifting between\n3.3V Arduino boards (Due, Giga R1) and the 5V RetroShield Z80.\n\nComponents:\n- U1: TXB0108 - Address Bus A0-A7 (pins 22-29)\n- U2: TXB0108 - Address Bus A8-A15 (pins 30-37)\n- U3: TXB0108 - Data Bus D0-D7 (pins 42-49)\n- U4: TXB0108 - Control Signals (pins 38-41, 50-53)\n\nPower:\n- VCCA (5V): From Arduino 5V or RetroShield\n- VCCB (3.3V): From Arduino 3.3V\n- GND: Common ground\n\nNotes:\n- All signals are directly connected through level shifters\n- No direction control needed (TXB0108 auto-senses)\n- Decoupling capacitors on each power pin"
+		(exclude_from_sim no)
+		(at 23.876 63.246 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "9b2fa588-43ea-43bd-88ff-b5de4c23b24d")
+	)
+	(text "TXB0108 Pinout (TSSOP-20):\n\n     VCCA ─┤1      20├─ VCCB\n       A1 ─┤2      19├─ B1\n       A2 ─┤3      18├─ B2\n       A3 ─┤4      17├─ B3\n       A4 ─┤5      16├─ B4\n       A5 ─┤6      15├─ B5\n       A6 ─┤7      14├─ B6\n       A7 ─┤8      13├─ B7\n       A8 ─┤9      12├─ B8\n       OE ─┤10     11├─ GND\n\nA-side: 5V (VCCA)\nB-side: 3.3V (VCCB)\nOE: Tie to VCCA for always-on"
+		(exclude_from_sim no)
+		(at 279.654 197.104 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "d11c9a5e-f3e4-4c6c-a9b4-e9234935aa78")
+	)
+	(text "U4: Control Signals\nRESET, IORQ, WR, MREQ\nINT, NMI, CLK, RD\nPins 38-41, 50-53"
+		(exclude_from_sim no)
+		(at 76.2 254 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "e176e656-2585-4ce9-aa51-fc917249d480")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module fritzingVersion="0.9.10">
+    <views>
+        <view name="breadboardView" backgroundColor="#ffffff" gridSize="0.1in" showGrid="1" alignToGrid="1" viewFromBelow="0"/>
+        <view name="schematicView" backgroundColor="#ffffff" gridSize="0.1in" showGrid="1" alignToGrid="1" viewFromBelow="0"/>
+        <view name="pcbView" backgroundColor="#333333" gridSize="0.1in" showGrid="1" alignToGrid="1" viewFromBelow="0" autorouteTraceWidth="24"/>
+    </views>
+    <instances>
+        <!-- Power Rails -->
+        <instance moduleIdRef="WireModuleID" modelIndex="1" path="">
+            <title>3.3V Rail</title>
+            <views>
+                <schematicView layer="schematicTrace">
+                    <geometry z="5" x="50" y="100" x1="0" y1="0" x2="900" y2="0" wireFlags="64"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="WireModuleID" modelIndex="2" path="">
+            <title>5V Rail</title>
+            <views>
+                <schematicView layer="schematicTrace">
+                    <geometry z="5" x="50" y="50" x1="0" y1="0" x2="900" y2="0" wireFlags="64"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="WireModuleID" modelIndex="3" path="">
+            <title>GND Rail</title>
+            <views>
+                <schematicView layer="schematicTrace">
+                    <geometry z="5" x="50" y="600" x1="0" y1="0" x2="900" y2="0" wireFlags="64"/>
+                </schematicView>
+            </views>
+        </instance>
+
+        <!-- U1: TXB0108 - Address Low -->
+        <instance moduleIdRef="SparkFun-Logic Level Converter-v13" modelIndex="100" path="">
+            <title>U1 - Addr Low (A0-A7)</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="100" y="200"/>
+                </schematicView>
+                <breadboardView layer="breadboard">
+                    <geometry z="2.5" x="100" y="200"/>
+                </breadboardView>
+            </views>
+        </instance>
+
+        <!-- U2: TXB0108 - Address High -->
+        <instance moduleIdRef="SparkFun-Logic Level Converter-v13" modelIndex="101" path="">
+            <title>U2 - Addr High (A8-A15)</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="300" y="200"/>
+                </schematicView>
+                <breadboardView layer="breadboard">
+                    <geometry z="2.5" x="300" y="200"/>
+                </breadboardView>
+            </views>
+        </instance>
+
+        <!-- U3: TXB0108 - Data Bus -->
+        <instance moduleIdRef="SparkFun-Logic Level Converter-v13" modelIndex="102" path="">
+            <title>U3 - Data (D0-D7)</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="500" y="200"/>
+                </schematicView>
+                <breadboardView layer="breadboard">
+                    <geometry z="2.5" x="500" y="200"/>
+                </breadboardView>
+            </views>
+        </instance>
+
+        <!-- U4: TXB0108 - Control -->
+        <instance moduleIdRef="SparkFun-Logic Level Converter-v13" modelIndex="103" path="">
+            <title>U4 - Control Signals</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="700" y="200"/>
+                </schematicView>
+                <breadboardView layer="breadboard">
+                    <geometry z="2.5" x="700" y="200"/>
+                </breadboardView>
+            </views>
+        </instance>
+
+        <!-- Arduino Due/Giga Header Connector -->
+        <instance moduleIdRef="generic_female_pin_header_32_100mil" modelIndex="200" path="">
+            <title>Arduino Header (Pins 22-53)</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="50" y="300"/>
+                </schematicView>
+                <breadboardView layer="breadboard">
+                    <geometry z="2.5" x="50" y="400"/>
+                </breadboardView>
+            </views>
+        </instance>
+
+        <!-- RetroShield Header Connector -->
+        <instance moduleIdRef="generic_male_pin_header_32_100mil" modelIndex="201" path="">
+            <title>RetroShield Header (Pins 22-53)</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="850" y="300"/>
+                </schematicView>
+                <breadboardView layer="breadboard">
+                    <geometry z="2.5" x="850" y="400"/>
+                </breadboardView>
+            </views>
+        </instance>
+
+        <!-- Decoupling Capacitors -->
+        <instance moduleIdRef="capacitor_100nf" modelIndex="300" path="">
+            <title>C1 - 100nF</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="120" y="150"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="capacitor_100nf" modelIndex="301" path="">
+            <title>C2 - 100nF</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="320" y="150"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="capacitor_100nf" modelIndex="302" path="">
+            <title>C3 - 100nF</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="520" y="150"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="capacitor_100nf" modelIndex="303" path="">
+            <title>C4 - 100nF</title>
+            <views>
+                <schematicView layer="schematic">
+                    <geometry z="2.5" x="720" y="150"/>
+                </schematicView>
+            </views>
+        </instance>
+
+        <!-- Text Labels -->
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="400" path="">
+            <title>Title</title>
+            <text>RetroShield Level Shifter Shield</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="300" y="20"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="401" path="">
+            <title>Subtitle</title>
+            <text>3.3V (Arduino Due/Giga R1) to 5V (RetroShield Z80)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="250" y="40"/>
+                </schematicView>
+            </views>
+        </instance>
+
+        <!-- Signal Labels for U1 -->
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="410" path="">
+            <text>A0 (Pin 22)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="210"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="411" path="">
+            <text>A1 (Pin 23)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="225"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="412" path="">
+            <text>A2 (Pin 24)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="240"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="413" path="">
+            <text>A3 (Pin 25)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="255"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="414" path="">
+            <text>A4 (Pin 26)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="270"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="415" path="">
+            <text>A5 (Pin 27)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="285"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="416" path="">
+            <text>A6 (Pin 28)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="300"/>
+                </schematicView>
+            </views>
+        </instance>
+        <instance moduleIdRef="LogoTextModuleID" modelIndex="417" path="">
+            <text>A7 (Pin 29)</text>
+            <views>
+                <schematicView layer="schematicText">
+                    <geometry z="6" x="60" y="315"/>
+                </schematicView>
+            </views>
+        </instance>
+    </instances>
+</module>
